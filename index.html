@@ -3,35 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>clip — presse-papier partagé</title>
+<title>clip</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="entry">
-  <header class="entry-top">
+<body class="gate-body">
+<div class="gate">
+  <header class="gate-top">
     <span class="logo">clip<span class="dot">.</span></span>
-    <span class="top-note">Presse-papier partagé</span>
+    <span class="gate-topnote">Accès privé</span>
   </header>
-  <main class="hero">
-    <p class="eyebrow"><span class="tick"></span>Le presse-papier universel</p>
-    <h1 class="title">Collez ici.<br><em class="serif">Retrouvez partout.</em></h1>
-    <p class="lede">Tapez un code à 4 chiffres. S’il existe, la conversation s’ouvre. Sinon, elle commence maintenant.</p>
-    <div class="code-input" aria-label="Code à 4 chiffres">
-      <span class="digit filled">4</span>
-      <span class="digit filled">8</span>
-      <span class="digit active"><span class="caret"></span></span>
-      <span class="digit"></span>
-    </div>
-    <p class="after-code">Le code devient l’adresse de votre conversation : <strong>clip.youndy.io/4821</strong></p>
-    <p class="hint"><span class="kbd">↵</span> Entrée pour continuer</p>
+  <main class="gate-main">
+    <form class="gate-card" onsubmit="return false">
+      <span class="gate-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
+      </span>
+      <p class="gate-kicker">Accès restreint</p>
+      <h1 class="gate-title">Code d’accès</h1>
+      <p class="gate-sub">Entrez le code à 4 chiffres.</p>
+      <div class="code-input gate-code">
+        <span class="digit active"><span class="caret"></span></span>
+        <span class="digit"></span>
+        <span class="digit"></span>
+        <span class="digit"></span>
+      </div>
+      <button class="gate-cta" type="submit">Entrer</button>
+    </form>
   </main>
-  <footer class="entry-foot">
-    <span class="mono">clip.youndy.io</span>
-    <span class="foot-dots">Sans compte <i></i> Sans installation <i></i> s’efface tout seul</span>
-  </footer>
+  <footer class="gate-foot"><span>clip.youndy.io</span></footer>
 </div>
 </body>
 </html>
